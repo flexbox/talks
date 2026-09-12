@@ -14,7 +14,7 @@ Would you like me to speak at one of your events? <a href="mailto:dleuliette+tal
 
 ## Upcoming Talks and Workshops
 
-- [next.app](https://www.nextappcon.com/agenda) (Berlin, Allemagne) | __Offline first app with Legend State and React Native__ | 09/10/26 | [slides](https://davidl.fr/courses) 
+- [next.app](https://www.nextappcon.com/agenda) (Berlin, Germany) | __Offline first app with Legend State and React Native__ | 09/10/26 | [slides](https://davidl.fr/courses) 
 - [Le Cross Platform Show](https://www.twitch.tv/flexboxLive)
 
 ## Previous Talks and Workshops
