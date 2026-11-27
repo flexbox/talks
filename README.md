@@ -1,8 +1,8 @@
 # Speaking and Workshops
 
-You can find more information about me and the topics I speak about here. Currently my speaking topics include `JavaScript`, `React Native` and `Automation`with a Indie Hacker mindset.
+You can find more information about me and the topics I speak about here. Currently my speaking topics include `JavaScript`, `React Native` and `Automation` with a Indie Hacker mindset.
 
-Would you like me to speak at one of your events? <a href="mailto:dleuliette+talk@gmail.com">Email me</a>, or [DM me on Twitter](https://twitter.com/intent/follow?screen_name=flexbox_)!
+Would you like me to speak at one of your events? <a href="mailto:david@weshipit.today?subject=Speaking%20request%3A%20talk%20at%20our%20event&body=Hi%20David%2C%0A%0AWe%20would%20love%20to%20have%20you%20speak%20at%20our%20event.%0A%0AEvent%20name%3A%0ADate%20%26%20location%3A%0AAudience%20%26%20expected%20attendees%3A%0ATopic%20we%20have%20in%20mind%3A%0A%0AThanks%21">Email me</a>, or [DM me on Twitter](https://twitter.com/intent/follow?screen_name=flexbox_)!
 
 ## Contents
 
@@ -14,7 +14,6 @@ Would you like me to speak at one of your events? <a href="mailto:dleuliette+tal
 
 ## Upcoming Talks and Workshops
 
-- [next.app](https://www.nextappcon.com/agenda) (Berlin, Germany) | __Offline first app with Legend State and React Native__ | 09/10/26 | [slides](https://davidl.fr/courses) 
 - [Le Cross Platform Show](https://www.twitch.tv/flexboxLive)
 
 ## Previous Talks and Workshops
@@ -23,6 +22,7 @@ Would you like me to speak at one of your events? <a href="mailto:dleuliette+tal
   <img src="https://raw.githubusercontent.com/flexbox/talks/master/talks-play.png" width="100%" />
 </a>
 
+- [next.app](https://www.nextappcon.com/agenda) (Berlin, Germany) | __Offline first app with Legend State and React Native__ | 09/10/26 | [slides](https://davidl.fr/courses)  [video](https://www.youtube.com/watch?v=jDnFFdwIEZM&t=136s)
 - [Le Wagon](https://app.livestorm.co/lewagon/talk-quelles-sont-les-meilleurs-outils-ia-pour-un-developpeur-web) | __Quels sont les meilleurs outils IA pour les développeurs web ?__ | 28/09/23 | [slides](https://davidl.fr/courses) [video](https://app.livestorm.co/lewagon/talk-quelles-sont-les-meilleurs-outils-ia-pour-un-developpeur-web)
 - [Human Coders](https://www.humancoders.com/formations/react-native) (Remote, France) | __React Native Bootcamp__ | 14/09/2023 | [curriculum](https://davidl.fr/bootcamp)
 - [ChainReact](https://chainreactconf.com/) (Portland, USA) | __Coach with @jjustice Testing React Native apps__ | 17/06/2023 | [curriculum](https://chainreactconf.com/workshops)
